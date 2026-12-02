@@ -1,0 +1,41 @@
+{
+  "sources": [
+    {
+      "url": "https://services3.arcgis.com/BU6Aadhn6tbBEdyk/ArcGIS/rest/services/GRID3_NGA_health_facilities_v2_0/FeatureServer/0/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=state%2Cfacility_level&returnGeometry=false&f=json",
+      "sha256": "58f64ffc1135c21ac3bcb3a7e2f42e73ced0b6fb4ba0a8e8e2daf0103825df6c"
+    },
+    {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/182/download/1392/Demographic%20Bulletin%202023.pdf",
+      "sha256": "5ad41c3f04c3e40656ad72d363bb837981ecb8e8ffe233d3b71a4de752844ab4"
+    }
+  ],
+  "observations": 37,
+  "findings": {
+    "states": 37,
+    "primary_facility_records": 44915,
+    "national_listed_primary_per_100k": 20.3,
+    "lowest_coverage_first": [
+      [
+        "Rivers",
+        8.862
+      ],
+      [
+        "Jigawa",
+        9.666
+      ],
+      [
+        "Kano",
+        10.108
+      ],
+      [
+        "Borno",
+        11.695
+      ],
+      [
+        "Bayelsa",
+        12.929
+      ]
+    ]
+  },
+  "limitations": "GRID3 v2.0 incorporates 2024 registry inputs but is non-exhaustive and non-validated; presence does not mean a facility is active or sufficiently staffed. Denominators are NPC projections published in the NBS Demographic Bulletin 2023. State counts screen data coverage; they do not prove service gaps, travel times or LGA capacity. No facility names or points are collected."
+}
